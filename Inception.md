@@ -1,4 +1,4 @@
-# Reunión Week 1
+# Meeting Week 1
 
 [Contrato del equipo.pdf](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/14895209/Contrato.del.equipo.pdf)
 
