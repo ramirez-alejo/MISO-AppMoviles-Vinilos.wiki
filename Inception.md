@@ -2,6 +2,10 @@
 
 [Contrato del equipo.pdf](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/14895209/Contrato.del.equipo.pdf)
 
+# Mockup
+
+[Mockup interactivo](https://www.figma.com/proto/KQIBjPZUVm1giryPtiuY10/Proyecto-A?page-id=0%3A1&type=design&node-id=8-6464&viewport=-3695%2C-1625%2C1.83&t=IUDYfrTQ6iYdXa7c-1&scaling=scale-down) 
+
 # Backlog
 
 | Identificador  | Nombre   | Descripción   | Sprint | Puntos de Historia |
