@@ -2,6 +2,11 @@
 
 [Contrato del equipo.pdf](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/14895209/Contrato.del.equipo.pdf)
 
+
+# Meeting Week 2
+
+[Video](https://www.youtube.com/watch?v=WmsOG8GHDqQ)
+
 # Mockup
 
 [Mockup interactivo](https://www.figma.com/proto/KQIBjPZUVm1giryPtiuY10/Proyecto-A?page-id=0%3A1&type=design&node-id=8-6464&viewport=-3695%2C-1625%2C1.83&t=IUDYfrTQ6iYdXa7c-1&scaling=scale-down) 
@@ -26,3 +31,4 @@
 | HU013 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas | x | x |
 | HU014 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | x | x |
 | HU015 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | x | x |
+
