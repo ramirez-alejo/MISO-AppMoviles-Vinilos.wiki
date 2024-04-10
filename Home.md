@@ -4,6 +4,10 @@
 * Camilo Barreto (fc.barreto@uniandes.edu.co)
 * Alejandro Ramirez (a.ramirez1123@uniandes.edu.co)
 
+## Franja de reunión del equipo
+Lunes a de 8 a 9pm <br>
+[Contrato del equipo.pdf](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/14895209/Contrato.del.equipo.pdf)
+
 # Backend (Desplegado en Azure)
 https://backendappmoviles.azurewebsites.net/
 
