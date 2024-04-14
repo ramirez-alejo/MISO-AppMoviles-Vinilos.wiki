@@ -17,6 +17,23 @@ Para ver el comportamiento de la creación de álbumes:
 1. Volver a hacer clic en **Agregar álbum**
 1. Dar Guardar (ese álbum tiene campos obligatorios no llenados y genera advertencia de error)
 
+# Arquitectura de la aplicación
+A continuació s epresnetan los diagrams de arquitectura:
+## Diagrama de contexto
+![Diagrama de contexto](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/d13adcbc-3323-47ce-9b2e-00ee431f1e97)
+## Diagrama de clases
+![Diagrama de clases](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/c2d6553d-fbbb-41b9-aff9-0c41b8d698ff)
+## Diagrama componente-conector
+![Diagrama componente conector](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/5e9d8732-9ba7-4532-b85f-7fa80c8de073)
+## Diagrama de despliegue
+![Diagrama de despliegue](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/f13cfd89-30e3-49db-af98-c176ebbbd18a)
+
+
+
+
+
+
+
 # Backlog
 
 
