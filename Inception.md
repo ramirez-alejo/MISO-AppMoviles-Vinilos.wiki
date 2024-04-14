@@ -9,7 +9,7 @@
 
 # Mockup
 
-[Mockup interactivo](https://www.figma.com/proto/KQIBjPZUVm1giryPtiuY10/Proyecto-A?page-id=0%3A1&type=design&node-id=8-6464&viewport=-3695%2C-1625%2C1.83&t=IUDYfrTQ6iYdXa7c-1&scaling=scale-down) 
+[Mockup interactivo ajustado](https://www.figma.com/file/yzlICr31qcxWwU0zQr8FfF/Aplicaciones-m%C3%B3viles?type=design&node-id=16%3A20390&mode=design&t=QdZjHSqERCr01LFP-1) 
 
 # Backlog
 
