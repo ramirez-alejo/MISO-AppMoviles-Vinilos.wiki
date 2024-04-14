@@ -9,7 +9,13 @@
 
 # Mockup
 
-[Mockup interactivo ajustado](https://www.figma.com/file/yzlICr31qcxWwU0zQr8FfF/Aplicaciones-m%C3%B3viles?type=design&node-id=16%3A20390&mode=design&t=QdZjHSqERCr01LFP-1) 
+[Mockup interactivo ajustado](https://www.figma.com/file/yzlICr31qcxWwU0zQr8FfF/Aplicaciones-m%C3%B3viles?type=design&node-id=16%3A20390&mode=design&t=QdZjHSqERCr01LFP-1)
+
+Para ver el comportamiento de la creación de álbumes:
+1. Hacer clic en **Agregar álbum**
+1. Dar Guardar (ese album simula que todos los campos son correctos).
+1. Volver a hacer clic en **Agregar álbum**
+1. Dar Guardar (ese álbum tiene campos obligatorios no llenados y genera advertencia de error)
 
 # Backlog
 
