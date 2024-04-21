@@ -14,6 +14,11 @@
 ### Diagrama de componentes
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/b7be952c-df7e-418e-8a1f-b98bf345a6c0)
 
+## Estrategia de pruebas
+[estrategia de pruebas Vinyls.pdf](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/15055536/estrategia.de.pruebas.Vinyls.pdf)
+
+### Inventario de pruebas manuales
+[Inventario-pruebas-manuales.xlsx](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/15055551/Inventario-pruebas-manuales.xlsx)
 
 
 
