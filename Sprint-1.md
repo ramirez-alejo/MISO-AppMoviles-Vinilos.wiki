@@ -1,7 +1,14 @@
 
-## Reuniones de equipo
 
-### Reunión de la semana 3
+
+## Historias de usuario
+
+| Identificador  | Nombre   | Descripción   | Sprint | Puntos de Historia |
+|---|---|---|---|---|
+| [HU001](H001) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 1 | 3 |
+| [HU003](H003) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 1 | 2 |
+
+## Reuniones de equipo
 [Video de la reunión semana 3](https://www.youtube.com/watch?v=_fNXY74928k)
 
 ## Diseño de arquitectura del sistema
