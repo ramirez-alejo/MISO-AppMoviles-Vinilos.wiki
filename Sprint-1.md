@@ -24,6 +24,46 @@
 ## Estrategia de pruebas
 [estrategia de pruebas Vinyls.pdf](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/15055536/estrategia.de.pruebas.Vinyls.pdf)
 
+## Resultados estrategia de pruebas
+
+Video: https://www.youtube.com/watch?v=Lu2ucUnc-h8 
+
+### Implementación 
+
+Para la estrategia de pruebas de ambas historias se implementó lo siguiente: 
+1. Pruebas manuales 
+ 
+2. Pruebas E2E 
+Las pruebas E2E se ejecutaron de dos modalidades, unas creando la actividad desde 0 y otras utilizando un servicio fake para utilizar datos mock. Además se ejecutaron en tres dispositivos que tienen las versiones 21, 22 y 34 del API de Android. 
+Ambas estrategias se encuentran en la ruta `app.src.androidTest.java.com.examples.viniloscompose.*` 
+Las pruebas que ejecutan la aplicación desde 0 se encuentran en la carpeta **activityTests**. Dentro de estas hay unas pruebas generales que prueban el correcto funcionamiento de la navegación (_NavigationTest.kt_) y la pantalla de inicio (_InicioScreenTest.kt_). 
+Las pruebas que ejecutan las pantallas con datos mock se encuentran en la carpeta **composeTests**. 
+
+#### HU001 
+1. Pruebas manuales 
+ 
+2. Pruebas E2E 
+   activityTests:  
+   - (AlbumScreenTest.kt) Se valida el correcto renderizado de la página de listar Álbumes incluyendo su contenido. Esto sólo se hace un test llamado renderAlbumTestScreen. 
+   composeTests: 
+   - (AlbumScreenTest.kt) En 2 tests se valida lo siguiente que hace parte de los criterios de aceptación. 
+       1. La página renderiza la cantidad esperada de Álbumes (3). 
+       2. Los álbumes tienen lo que se espera de ellos: Nombre, Imágen, Nombre del artista. 
+ 
+ 
+#### HU003 
+1. Pruebas manuales 
+ 
+2. Pruebas E2E 
+   activityTests:  
+      - (MusicianScreenTest.kt) Se valida el correcto renderizado de la página de listar Álbumes incluyendo su contenido. Esto sólo se hace un test llamado renderMusicianTestScreen. El test tiene en cuenta la navegación a la página y el renderizado de los componentes que hacen parte de la página.  
+   composeTests: 
+     - (MusicianScreenTest.kt)  En 2 tests se valida lo siguiente que hace parte de los criterios de aceptación. 
+        1. La página renderiza la cantidad esperada de Artistas (3). 
+        2. Los artistas tienen lo que se espera de ellos: Nombre e Imágen. 
+
+ 
+
 ### Inventario de pruebas manuales
 [Inventario-pruebas-manuales.xlsx](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/15055551/Inventario-pruebas-manuales.xlsx)
 
