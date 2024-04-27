@@ -26,7 +26,7 @@
 
 ## Resultados estrategia de pruebas
 
-Video: https://www.youtube.com/watch?v=Lu2ucUnc-h8 
+Video: [https://www.youtube.com/watch?v=F0egdqZX--s](https://www.youtube.com/watch?v=F0egdqZX--s)
 
 ### Implementación 
 
