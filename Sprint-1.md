@@ -43,21 +43,21 @@ Las pruebas que ejecutan las pantallas con datos mock se encuentran en la carpet
 1. Pruebas manuales 
  
 2. Pruebas E2E 
-   activityTests:  
-   - (AlbumScreenTest.kt) Se valida el correcto renderizado de la página de listar Álbumes incluyendo su contenido. Esto sólo se hace un test llamado renderAlbumTestScreen. 
-   composeTests: 
-   - (AlbumScreenTest.kt) En 2 tests se valida lo siguiente que hace parte de los criterios de aceptación. 
-       1. La página renderiza la cantidad esperada de Álbumes (3). 
-       2. Los álbumes tienen lo que se espera de ellos: Nombre, Imágen, Nombre del artista. 
+   - activityTests:  
+     - (AlbumScreenTest.kt) Se valida el correcto renderizado de la página de listar Álbumes incluyendo su contenido. Esto sólo se hace un test llamado renderAlbumTestScreen. 
+   - composeTests: 
+     - (AlbumScreenTest.kt) En 2 tests se valida lo siguiente que hace parte de los criterios de aceptación. 
+         1. La página renderiza la cantidad esperada de Álbumes (3). 
+         2. Los álbumes tienen lo que se espera de ellos: Nombre, Imágen, Nombre del artista. 
  
  
 #### HU003 
 1. Pruebas manuales 
  
 2. Pruebas E2E 
-   activityTests:  
+   - activityTests:  
       - (MusicianScreenTest.kt) Se valida el correcto renderizado de la página de listar Álbumes incluyendo su contenido. Esto sólo se hace un test llamado renderMusicianTestScreen. El test tiene en cuenta la navegación a la página y el renderizado de los componentes que hacen parte de la página.  
-   composeTests: 
+   - composeTests: 
      - (MusicianScreenTest.kt)  En 2 tests se valida lo siguiente que hace parte de los criterios de aceptación. 
         1. La página renderiza la cantidad esperada de Artistas (3). 
         2. Los artistas tienen lo que se espera de ellos: Nombre e Imágen. 
