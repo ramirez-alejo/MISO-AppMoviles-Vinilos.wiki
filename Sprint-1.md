@@ -67,6 +67,10 @@ Las pruebas que ejecutan las pantallas con datos mock se encuentran en la carpet
 ### Inventario de pruebas manuales
 [Inventario-pruebas-manuales.xlsx](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/files/15143249/Inventario-pruebas-manuales.xlsx)
 
+### APK
+
+[APK-vinilos](https://drive.google.com/file/d/1LQ576A_pfC64xrb9sUgMTngV1a09kQ5N/view?usp=drive_link)
+
 
 
 
