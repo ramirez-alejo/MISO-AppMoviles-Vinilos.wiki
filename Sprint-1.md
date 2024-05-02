@@ -75,6 +75,8 @@ Las pruebas que ejecutan las pantallas con datos mock se encuentran en la carpet
 
 <img src="https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/a71ee19b-2e06-4bb6-83a0-7c2e5c3dea78" width=30% height=30%>
 
+# Retrospectiva
+[Retrospectiva iteración 1](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/wiki/Retrospectiva-Iteraci%C3%B3n-1)
 
 
 
