@@ -1,5 +1,27 @@
 Sprint 2...
 
+## Historias de usuario de la iteración
+
+| Identificador  | Nombre   | Descripción   | Sprint | Puntos de Historia |
+|---|---|---|---|---|
+| [HU002](H002) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 2 | 3 |
+| [HU004](H004) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | 2 | 2 |
+| [HU005](H005) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | 2 | 2 |
+
+## Reuniones del equipo
+[Reunión equipo semana 5](https://www.youtube.com/watch?v=r8w8ixMoZRo)
+
+## Diseño de arquitectura del sistema
+### Diagrama de contexto
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/745505a7-bd21-46a3-b6c6-c4fd81472935)
+### Diagrama de clases
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/ee77e703-eac6-4502-badc-51de8e37f64f)
+### Diagrama de paquetes
+Falta
+### Diagrama de componentes
+Falta
+
+
 ## Inventario de pruebas manuales 
 Las pruebas manuales del sprint empiezan en la PM8
 
