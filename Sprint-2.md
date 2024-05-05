@@ -19,7 +19,7 @@ Sprint 2...
 ### Diagrama de paquetes
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/7a033c48-647f-4251-9daa-9acbf2619698)
 ### Diagrama de componentes
-Falta
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/632761aa-dba2-4bbe-8425-4ad7b3fb84ff)
 
 
 ## Inventario de pruebas manuales 
