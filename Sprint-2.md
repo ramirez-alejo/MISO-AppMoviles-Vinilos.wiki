@@ -17,7 +17,7 @@ Sprint 2...
 ### Diagrama de clases
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/ee77e703-eac6-4502-badc-51de8e37f64f)
 ### Diagrama de paquetes
-Falta
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/7a033c48-647f-4251-9daa-9acbf2619698)
 ### Diagrama de componentes
 Falta
 
