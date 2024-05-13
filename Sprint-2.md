@@ -42,7 +42,7 @@ Las pruebas manuales del sprint empiezan en la PM8
 [Inventario de pruebas manuales](https://1drv.ms/x/s!AvATt75FC1OqsBNQvYER0l2-8R54?e=gjBTxk)
 
 
-### Pruebas automatizadas de integración
+### Pruebas E2E
 
 [Video](https://www.youtube.com/watch?v=x-p0dMHzcfM)
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/9ef3919d-733b-4eb7-a3cc-96cc3f22ed97)
