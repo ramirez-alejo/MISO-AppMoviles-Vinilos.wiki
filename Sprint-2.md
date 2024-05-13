@@ -45,7 +45,8 @@ Las pruebas manuales del sprint empiezan en la PM8
 ### Pruebas automatizadas de integración
 
 [Video](https://www.youtube.com/watch?v=x-p0dMHzcfM)
-![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/b777bdce-5855-4861-a843-7dae2f8790b6)
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/9ef3919d-733b-4eb7-a3cc-96cc3f22ed97)
+
 
 ### Perfilamiento
 
