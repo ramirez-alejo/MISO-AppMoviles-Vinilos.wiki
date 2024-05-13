@@ -35,6 +35,10 @@ Las pruebas manuales del sprint empiezan en la PM8
 
 [Video](https://www.youtube.com/watch?v=nf-XKPA40MQ)
 
+### Pruebas automatizadas de integración
+
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/b777bdce-5855-4861-a843-7dae2f8790b6)
+
 ### Perfilamiento
 
 #### Samsung S21 API 34 
