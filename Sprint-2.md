@@ -26,11 +26,6 @@ Sprint 2...
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/632761aa-dba2-4bbe-8425-4ad7b3fb84ff)
 
 
-## Inventario de pruebas manuales 
-Las pruebas manuales del sprint empiezan en la PM8
-
-[Inventario de pruebas manuales](https://1drv.ms/x/s!AvATt75FC1OqsBNQvYER0l2-8R54?e=gjBTxk)
-
 ## Estrategia de pruebas
 
 Tipo | Nivel | Técnica | Objetivo
@@ -39,10 +34,17 @@ No funcional | Sistema | Perfilamiento | Hacer pruebas de perfilamiento manuales
 Funcionales | Integración | Pruebas e2e | Correr pruebas automatizadas sobre la interfaz gráfica que ejecuten las acciones sobre la app móvil en diferentes dispositivos Android. Los dispositivos son con API version 21, 22 y 34. Las pruebas se enfocan en los criterios de aceptación de las historias de usuario.
 Funcionales | Sistema | Pruebas manuales | Pruebas manuales atendiendo el inventario de pruebas propuesto.
 
-[Video](https://www.youtube.com/watch?v=x-p0dMHzcfM)
+
+
+### Inventario de pruebas manuales 
+Las pruebas manuales del sprint empiezan en la PM8
+
+[Inventario de pruebas manuales](https://1drv.ms/x/s!AvATt75FC1OqsBNQvYER0l2-8R54?e=gjBTxk)
+
 
 ### Pruebas automatizadas de integración
 
+[Video](https://www.youtube.com/watch?v=x-p0dMHzcfM)
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/b777bdce-5855-4861-a843-7dae2f8790b6)
 
 ### Perfilamiento
