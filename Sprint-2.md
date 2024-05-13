@@ -39,7 +39,7 @@ No funcional | Sistema | Perfilamiento | Hacer pruebas de perfilamiento manuales
 Funcionales | Integración | Pruebas e2e | Correr pruebas automatizadas sobre la interfaz gráfica que ejecuten las acciones sobre la app móvil en diferentes dispositivos Android. Los dispositivos son con API version 21, 22 y 34. Las pruebas se enfocan en los criterios de aceptación de las historias de usuario.
 Funcionales | Sistema | Pruebas manuales | Pruebas manuales atendiendo el inventario de pruebas propuesto.
 
-[Video](https://www.youtube.com/watch?v=nf-XKPA40MQ)
+[Video](https://www.youtube.com/watch?v=x-p0dMHzcfM)
 
 ### Pruebas automatizadas de integración
 
