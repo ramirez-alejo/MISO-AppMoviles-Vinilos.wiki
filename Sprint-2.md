@@ -29,6 +29,32 @@ Sprint 2...
 ## Inventario de pruebas manuales 
 Las pruebas manuales del sprint empiezan en la PM8
 
-[Inventario de pruebas manaules](https://1drv.ms/x/s!AvATt75FC1OqsBNQvYER0l2-8R54?e=gjBTxk)
+[Inventario de pruebas manuales](https://1drv.ms/x/s!AvATt75FC1OqsBNQvYER0l2-8R54?e=gjBTxk)
 
 ## Estrategia de pruebas
+
+[Video](https://www.youtube.com/watch?v=nf-XKPA40MQ)
+
+### Perfilamiento
+
+#### Samsung S21 API 34 
+
+##### Arranque 
+ 
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/d3b71c8d-f9f2-457e-8773-c7e630d54e60)
+
+##### Paso de Background a foreground.
+
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/d9a54a92-7698-4822-9e29-bcef4e44919a)
+
+La memoria baja a 150Mb estando en background y sube a 183Mb estando visible. Esto refleja que le consumo de memoria de la aplicación en runtime es relativamente bajo. También podemos notar que el uso de CPU es bajo o nulo durante la transición, todo lo que aumenta es la RAM.
+
+##### Reposo-Interacción-Reposo 
+ 
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/baea4a80-a510-41e0-b04f-2c1b591ee380)
+
+En este caso se ve como la aplicación mantiene un consumo estable de memoria que, de hecho, baja de 183Mb a 170Mb. 
+
+Todos estos casos fueron medidos con varias aplicaciones abiertas en simultáneo. 
+
+En general el uso de CPU y Memoria se mantiene bajo y estable (<30% y <200Mb), los picos suceden cuando se hace el primer llamado al backend o cuando se pasa de background a foreground. Cosas que son esperadas. Además, vemos que el uso de meoria va bajando con el transcurso del tiempo y creemos que se trata de el garbage collector de Android, trabajando de manera esperada.  
