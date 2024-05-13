@@ -71,3 +71,8 @@ En este caso se ve como la aplicación mantiene un consumo estable de memoria qu
 Todos estos casos fueron medidos con varias aplicaciones abiertas en simultáneo. 
 
 En general el uso de CPU y Memoria se mantiene bajo y estable (<30% y <200Mb), los picos suceden cuando se hace el primer llamado al backend o cuando se pasa de background a foreground. Cosas que son esperadas. Además, vemos que el uso de meoria va bajando con el transcurso del tiempo y creemos que se trata de el garbage collector de Android, trabajando de manera esperada.  
+
+
+### APK sprint 2
+
+[APK vinilos sprint 2](https://drive.google.com/file/d/1LxcsctxUqWNw40hshO1oC7xzTLTlDT1A/view?usp=drive_link)
