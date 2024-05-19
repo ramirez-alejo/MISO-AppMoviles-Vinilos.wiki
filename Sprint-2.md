@@ -1,5 +1,3 @@
-Sprint 2...
-
 ## Burndown chart del sprint 1
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/e9dc6bc6-f246-4e52-9657-e1fb0e82b1ec)
 
