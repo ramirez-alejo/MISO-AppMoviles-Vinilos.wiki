@@ -1,6 +1,27 @@
 ## Burndown chart del sprint 2
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142316821/498c3fa3-ee6a-4d9a-8a9d-78c5960e8c36)
 
+### Resumen del Burndown Chart del Sprint 2
+
+El Burndown Chart muestra el progreso de la iteración (en azul) y del proyecto (en naranja) durante el sprint 2.
+
+#### Puntos Clave:
+Inicio del Sprint:
+
+El proyecto comenzó con 18 puntos de historia pendientes.
+
+La iteración comenzó con 7 puntos de historia pendientes.
+
+Progreso de la Iteración (línea azul):
+
+En la tercera semana del proyecto (primera de la iteracion), los puntos de historia se mantuvieron en 7.
+En la cuarta semana del proyecto (segunda de la iteracion),  los puntos de historia se redujeron a 0, completando todas las tareas asignadas a la iteración.
+
+Conclusión:
+
+El equipo logró completar todas las tareas de la iteración a tiempo, reduciendo los puntos de historia de 7 a 0 en la cuarta semana. Sin embargo, el progreso del proyecto se concentro en la cuarta semana. Esto indica que aunque la iteración fue exitosa, el trabajo presento una concentracion de trabajo mayor hacia el final del sprint y esto podria ser una opcion de mejora por ejemplo ajustando la planeacion.
+
+
 
 ## Historias de usuario de la iteración
 
