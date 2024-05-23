@@ -11,7 +11,8 @@
 | [HU008](H008) | Asociar tracks con un album | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | 3 | 2 |
 
 ## Reuniones del equipo
-
+[Reunión equipo semana 7](/ramirez-alejo/MISO-AppMoviles-Vinilos/wiki/Reunión-W7)
+[Reunión equipo semana 8](/ramirez-alejo/MISO-AppMoviles-Vinilos/wiki/Reunion-W8)
 
 ## Diseño de arquitectura del sistema
 ### Diagrama de contexto
