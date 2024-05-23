@@ -12,6 +12,7 @@
 
 ## Reuniones del equipo
 [Reunión equipo semana 7](/ramirez-alejo/MISO-AppMoviles-Vinilos/wiki/Reunión-W7)
+
 [Reunión equipo semana 8](/ramirez-alejo/MISO-AppMoviles-Vinilos/wiki/Reunion-W8)
 
 ## Diseño de arquitectura del sistema
