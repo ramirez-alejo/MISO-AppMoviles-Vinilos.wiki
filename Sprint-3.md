@@ -91,7 +91,28 @@ En este caso se ve como la aplicación mantiene un consumo estable de memoria qu
 
 Todos estos casos fueron medidos con varias aplicaciones abiertas en simultáneo. 
 
-En general el uso de CPU y Memoria se mantiene bajo y estable (<30% y <200Mb), los picos suceden cuando se hace el primer llamado al backend o cuando se pasa de background a foreground. Cosas que son esperadas. Además, vemos que el uso de meoria va bajando con el transcurso del tiempo y creemos que se trata de el garbage collector de Android, trabajando de manera esperada.  
+En general el uso de CPU y Memoria se mantiene bajo y estable (<30% y <200Mb), los picos suceden cuando se hace el primer llamado al backend o cuando se pasa de background a foreground. Cosas que son esperadas. Además, vemos que el uso de meoria va bajando con el transcurso del tiempo y creemos que se trata de el garbage collector de Android, trabajando de manera esperada. 
+
+
+### Accesibilidad 
+
+Para mejorar la accesibilidad de la aplicación, utilizamos la herramienta Accessibility Scanner. Esta herramienta generó un reporte detallado con recomendaciones específicas para optimizar la accesibilidad de nuestra aplicación. Basándonos en los resultados obtenidos, implementamos las mejoras sugeridas, lo que permitió una experiencia más inclusiva y accesible para todos los usuarios.
+
+Realizar análisis de accesibilidad es esencial para asegurar que nuestra aplicación sea fácil de usar para todos, independientemente de sus capacidades o circunstancias. Esto no solo beneficia a personas con discapacidades, sino también a aquellos que puedan estar en situaciones temporales de limitación, como usuarios en entornos ruidosos o con pantallas pequeñas. Además, al mejorar la accesibilidad, incrementamos la satisfacción del usuario y ampliamos nuestro alcance, cumpliendo con estándares de calidad y fomentando una experiencia inclusiva para todos.
+
+A continuación, presentamos las evidencias y resultados detallados del reporte generado por Accessibility Scanner. Estas evidencias destacan las áreas específicas que mejoramos y muestran cómo cada ajuste contribuyó a una mejor accesibilidad general de nuestra aplicación.
+
+#### Evidencias reporte accesibilidad
+
+- [Video reporte](https://drive.google.com/file/d/1aX0Wy_4OIr7BuI1zzVKsiupNA69frLLS/view?usp=sharing)
+- [Archivos reporte](https://drive.google.com/file/d/1MmWEbaRsxvYRg0HEU1_ZuQebjlF8DzHr/view?usp=sharing)
+
+<img src="https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/a7c64668-dc4d-45e2-ba0f-8dda6beb5fc9" width=30% height=30%>
+
+
+#### Implementación de las mejoras en la aplicación 
+
+[Pull request  accesibilidad](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/pull/81)
 
 
 ### APK sprint 3
