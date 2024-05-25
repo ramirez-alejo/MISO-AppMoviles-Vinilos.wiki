@@ -68,6 +68,19 @@ Las pruebas manuales del sprint empiezan en la PM8
 [Video](https://www.youtube.com/watch?v=x-p0dMHzcfM)
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/9ef3919d-733b-4eb7-a3cc-96cc3f22ed97)
 
+### Pruebas de reconocimiento 
+
+Las pruebas de reconocimiento son fundamentales en el desarrollo de aplicaciones móviles, ya que permiten evaluar cómo se comporta la aplicación en situaciones aleatorias y no planificadas. Utilizando herramientas como Monkey de Android, se pueden generar eventos aleatorios que simulan la interacción del usuario, ayudando a identificar posibles fallos y comportamientos inesperados. Estas pruebas no solo garantizan la robustez y la estabilidad de la aplicación, sino que también mejoran la experiencia del usuario final al asegurar que la aplicación funcione correctamente en una amplia gama de escenarios.
+
+#### Aleatorias Monkey ADB
+
+A continuación, presentaremos un video que muestra la ejecución de una sesión de pruebas de reconocimiento utilizando Monkey, acompañado por el log de ejecución correspondiente. Este material evidencia cómo la herramienta inyecta eventos aleatorios y cómo la aplicación responde a estos, proporcionando una visión clara de su rendimiento y estabilidad bajo condiciones impredecibles.
+
+- [Log de ejecución Monkey ADB](https://drive.google.com/file/d/16ZF-PTaJ_akA1SDwN_ZE-WXtUEq5opQL/view?usp=drive_link)
+- [Video ejecución Monkey ADB](https://drive.google.com/file/d/11q-kV-CTGzvMcvqK_-8Tgw_ME-axdlso/view?usp=drive_link)
+
+<img src="https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/22517fca-49a2-44ad-b119-d626afae2ca5" width=60% height=60%>
+
 
 ### Perfilamiento
 
