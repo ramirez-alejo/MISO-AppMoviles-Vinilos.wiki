@@ -70,7 +70,7 @@ Las pruebas manuales del sprint empiezan en la PM8
 
 ### Pruebas de reconocimiento 
 
-Las pruebas de reconocimiento son fundamentales en el desarrollo de aplicaciones móviles, ya que permiten evaluar cómo se comporta la aplicación en situaciones aleatorias y no planificadas. Utilizando herramientas como Monkey de Android, se pueden generar eventos aleatorios que simulan la interacción del usuario, ayudando a identificar posibles fallos y comportamientos inesperados. Estas pruebas no solo garantizan la robustez y la estabilidad de la aplicación, sino que también mejoran la experiencia del usuario final al asegurar que la aplicación funcione correctamente en una amplia gama de escenarios.
+Las pruebas de reconocimiento son fundamentales en el desarrollo de aplicaciones móviles, ya que permiten evaluar cómo se comporta la aplicación en situaciones aleatorias y no planificadas. Utilizando herramientas como Monkey de Android y Firebase Test Lab Robo, se pueden generar eventos aleatorios que simulan la interacción del usuario, ayudando a identificar posibles fallos y comportamientos inesperados. Estas pruebas no solo garantizan la robustez y la estabilidad de la aplicación, sino que también mejoran la experiencia del usuario final al asegurar que la aplicación funcione correctamente en una amplia gama de escenarios.
 
 #### Aleatorias Monkey ADB
 
@@ -80,6 +80,20 @@ A continuación, presentaremos un video que muestra la ejecución de una sesión
 - [Video ejecución Monkey ADB](https://drive.google.com/file/d/11q-kV-CTGzvMcvqK_-8Tgw_ME-axdlso/view?usp=drive_link)
 
 <img src="https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/22517fca-49a2-44ad-b119-d626afae2ca5" width=60% height=60%>
+
+#### Firebase TestLab Robo
+
+Creamos un escenario de prueba en Firebase test lab en un dispositivo Pixel 5 con nivel de API 30. Se ejecuto una prueba de reconocimiento de 5 minutos, a continuación, se muestra el video de la ejecución y se adjunta el grafico de rastreo:
+
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/ddcdfb1d-6fd8-43db-a255-e22bf7b93364)
+
+
+- [Video ejecución Firebase test lab](https://drive.google.com/file/d/1fSkjYhd2b4SZrktiwLQW9vyDTZvf3h1G/view?usp=drive_link)
+- [Grafico de rastreo](https://drive.google.com/file/d/1zg4xTUJZjIKSbxs4J4V9kvBtr-vkiXuD/view?usp=sharing)
+
+<img src="https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/e1188929-efcf-480b-8c19-80417cabbf58)" width=30% height=30%>
+
+
 
 
 ### Perfilamiento
