@@ -97,24 +97,46 @@ Creamos un escenario de prueba en Firebase test lab en un dispositivo Pixel 5 co
 #### Samsung S21 API 34 
 
 ##### Arranque 
- 
-![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/d3b71c8d-f9f2-457e-8773-c7e630d54e60)
+
+También hay un incremento en la memoria de la aplicación durante su uso (pero no se detectan memory leaks). El incremento se explica porque se navega a distintas secciones de la aplicación.
+
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/6044b3dc-21b9-40ba-baab-937cfb9e8b74)
 
 ##### Paso de Background a foreground.
 
+
+###### Background 
+
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/77ff5373-a999-4613-a662-317d69826669)
+
+###### Foreground
+
 ![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/d9a54a92-7698-4822-9e29-bcef4e44919a)
 
-La memoria baja a 150Mb estando en background y sube a 183Mb estando visible. Esto refleja que le consumo de memoria de la aplicación en runtime es relativamente bajo. También podemos notar que el uso de CPU es bajo o nulo durante la transición, todo lo que aumenta es la RAM.
+La memoria baja a 123MiB estando en background y sube a 157Mb estando visible. Esto refleja que le consumo de memoria de la aplicación en runtime es relativamente bajo. También podemos notar que el uso de CPU es bajo o nulo durante la transición, todo lo que aumenta es la RAM.
 
 ##### Reposo-Interacción-Reposo 
- 
-![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/baea4a80-a510-41e0-b04f-2c1b591ee380)
 
-En este caso se ve como la aplicación mantiene un consumo estable de memoria que, de hecho, baja de 183Mb a 170Mb. 
+###### Reposo 
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/f17cef89-69a2-4d9f-8f8c-f192a04f1475)
+
+###### Interacción
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/fcbf9f4b-9a99-40a0-88a7-32b449e635ff)
+
+###### Reposo
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/79282889-62fe-4f0e-a24d-65ae66008847)
+
+###### Apagado de pantalla
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/31115265/52cd68ed-09a7-48e3-9271-e97d30d93ea3)
+
+En este caso se ve como la aplicación mantiene un consumo estable de memoria que no incrementa. Los incrementos de memoria y el uso del CPU suceden cuando se hacen llamados al backend o al cache de la aplicación.
 
 Todos estos casos fueron medidos con varias aplicaciones abiertas en simultáneo. 
 
-En general el uso de CPU y Memoria se mantiene bajo y estable (<30% y <200Mb), los picos suceden cuando se hace el primer llamado al backend o cuando se pasa de background a foreground. Cosas que son esperadas. Además, vemos que el uso de meoria va bajando con el transcurso del tiempo y creemos que se trata de el garbage collector de Android, trabajando de manera esperada. 
+En general el uso de CPU y Memoria se mantiene bajo y estable (<30% y ~=200Mb).
+
+Los picos de uso de memoria y CPU están cuando se hacen llamados al backend 
+
 
 
 ### Accesibilidad 
