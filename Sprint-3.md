@@ -49,11 +49,7 @@ El equipo logró completar todas las tareas de la iteración a tiempo, reduciend
 
 ## Estrategia de pruebas
 
-Tipo | Nivel | Técnica | Objetivo
--- | -- | -- | --
-No funcional | Sistema | Perfilamiento | Hacer pruebas de perfilamiento manuales en los siguientes escenarios: Paso de background a foreground Interacción, Reposo, retoma de interacción Varias apps abiertas en el dispositivo
-Funcionales | Integración | Pruebas e2e | Correr pruebas automatizadas sobre la interfaz gráfica que ejecuten las acciones sobre la app móvil en diferentes dispositivos Android. Los dispositivos son con API version 21, 22 y 34. Las pruebas se enfocan en los criterios de aceptación de las historias de usuario.
-Funcionales | Sistema | Pruebas manuales | Pruebas manuales atendiendo el inventario de pruebas propuesto.
+[Estrategia de pruebas para el sprint 3](https://1drv.ms/w/s!AvATt75FC1OqsBnQkBilNiHq7QkD?e=Us1Us4)
 
 
 
