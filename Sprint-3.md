@@ -161,3 +161,5 @@ A continuación, presentamos las evidencias y resultados detallados del reporte 
 
 
 ### APK sprint 3
+
+[APK vinilos sprint 3](https://drive.google.com/file/d/1Pdovqbb4d9PXRPepI9Hmq3nWhYBRnWEh/view?usp=sharing)
