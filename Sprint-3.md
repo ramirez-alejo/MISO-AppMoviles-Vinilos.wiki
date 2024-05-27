@@ -160,6 +160,28 @@ A continuación, presentamos las evidencias y resultados detallados del reporte 
 [Pull request  accesibilidad](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/pull/81)
 
 
+###  Micro-optimizaciones
+
+En nuestro enfoque de micro optimización, hemos adoptado el uso de estructuras y tipos que son eficientes en términos de memoria. Utilizamos Sealed Classes para gestionar estados de manera optimizada, Data Classes para representar datos de forma inmutable y Lazy Composables para cargar elementos de manera eficiente en la interfaz de usuario. Estas decisiones no solo mejoran el rendimiento general de la aplicación, sino que también optimizan el uso de memoria al reducir la cantidad de recursos necesarios para mantener y procesar datos.
+
+
+#### data class
+
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/f57c0fe6-bb3d-41e3-87ef-49d2dbb268c5)
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/cab8d05b-b129-4aa1-8067-57a368d02b24)
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/7f00c4ba-49a7-4581-a913-dce847909098)
+
+#### sealed class
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/77be671d-1207-4119-bb14-c65f89b06be0)
+
+#### Lazy Composables
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/04bbc4d6-1049-4cb3-9386-b53a4a888853)
+![image](https://github.com/ramirez-alejo/MISO-AppMoviles-Vinilos/assets/142703349/2ee0cde4-a126-463c-bb93-ce0267a2bf5b)
+
+
+ 
+
+
 ### APK sprint 3
 
 [APK vinilos sprint 3](https://drive.google.com/file/d/1Pdovqbb4d9PXRPepI9Hmq3nWhYBRnWEh/view?usp=sharing)
